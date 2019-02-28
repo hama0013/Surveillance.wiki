@@ -1,3 +1,2 @@
-Welcome to the Surveillance wiki!
-
-Www.harlfinger.net/surveillance_mh.html
+Welcome to the Surveillance wiki
+[My Homepage](www.harlfinger.net/surveillance_mh.html)
